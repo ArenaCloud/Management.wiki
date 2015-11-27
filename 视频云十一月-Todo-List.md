@@ -7,7 +7,7 @@
 - [ ] xxx
 
 ## 直播云服务
-- [ ] 实时视频截图 for Feel (Due. 11/3)
+- [x] 实时视频截图 for Feel (Due. 11/3)
 - [ ] 播放器支持逐帧播放 (Due. 11/6) @fwlp
 - [ ] 线上正式/测试 Project 功能支持 for Feel，需检查 stream 生成的唯一性
 
